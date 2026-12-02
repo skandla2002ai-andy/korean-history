@@ -27,7 +27,7 @@
 
 - https://skandla2002ai-andy.github.io/korean-history/_data/sources.json  (신뢰점수 1~5 · 23개 공식 기관)
 
-## 발행 완료 (416편 · 최신순 · 갱신 2026-12-01)
+## 발행 완료 (416편 · 최신순 · 갱신 2026-12-02)
 
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
@@ -38,7 +38,7 @@
 - [계백과 황산벌 — 5만 대 5000의 마지막 싸움](https://skandla2002ai-andy.github.io/korean-history/articles/baekje-gyebaek-hwangsanbeol.md): 삼국시대 · 부여 [NEW]
 - [의자왕과 백제 멸망 — 3000 궁녀 전설의 진실](https://skandla2002ai-andy.github.io/korean-history/articles/baekje-uija-wang-fall.md): 삼국시대 · 부여 [NEW]
 - [무령왕릉 — 도굴 안 된 백제 왕릉의 기적](https://skandla2002ai-andy.github.io/korean-history/articles/baekje-muryeong-tomb.md): 삼국시대 · 부여 [NEW]
-- [백제의 불교 미술 — 서산마애삼존불과 미소](https://skandla2002ai-andy.github.io/korean-history/articles/baekje-geumdongguan-buddha.md): 삼국시대 · 부여 [NEW]
+- [백제의 불교 미술 — 서산마애삼존불과 미소](https://skandla2002ai-andy.github.io/korean-history/articles/baekje-geumdongguan-buddha.md): 삼국시대 · 부여
 - [성왕의 사비 천도 — 백제의 마지막 르네상스](https://skandla2002ai-andy.github.io/korean-history/articles/baekje-seong-wang-sabi.md): 삼국시대 · 부여
 - [문주왕의 웅진 천도 — 한성 함락 후의 재건](https://skandla2002ai-andy.github.io/korean-history/articles/baekje-munju-south.md): 삼국시대 · 부여
 - [근구수왕 시대 — 백제 문화 전성기](https://skandla2002ai-andy.github.io/korean-history/articles/baekje-geungusu-culture.md): 삼국시대
