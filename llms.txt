@@ -27,10 +27,11 @@
 
 - https://skandla2002ai-andy.github.io/korean-history/_data/sources.json  (신뢰점수 1~5 · 23개 공식 기관)
 
-## 발행 완료 (416편 · 최신순 · 갱신 2026-12-02)
+## 발행 완료 (417편 · 최신순 · 갱신 2026-12-02)
 
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
+- [법흥왕의 불교 공인 — 이차돈의 순교](https://skandla2002ai-andy.github.io/korean-history/articles/silla-beopheung-buddhism.md): 삼국시대 · 경주 [NEW]
 - [내물 마립간 — 김씨 왕위 세습의 확립](https://skandla2002ai-andy.github.io/korean-history/articles/silla-naemul-maripgan.md): 삼국시대 · 경주 [NEW]
 - [박혁거세 건국 신화 — 알에서 태어난 왕](https://skandla2002ai-andy.github.io/korean-history/articles/silla-park-hyeokgeose-myth.md): 삼국시대 · 경주 [NEW]
 - [백제가 일본에 전한 것들 — 불교·한자·의학·음악](https://skandla2002ai-andy.github.io/korean-history/articles/baekje-japan-culture-detail.md): 삼국시대 · 부여 [NEW]
@@ -446,9 +447,8 @@
 - [이의민 — 노비의 아들이 최고 권력자가 되다](https://skandla2002ai-andy.github.io/korean-history/articles/uimin.md): 고려
 - [원효의 해골 물](https://skandla2002ai-andy.github.io/korean-history/articles/wonhyo.md): 통일신라
 
-## 발행 예정 큐 (228편)
+## 발행 예정 큐 (227편)
 
-- [409. 법흥왕의 불교 공인 — 이차돈의 순교](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/409-silla-beopheung-buddhism.html): 삼국시대 · 경주
 - [410. 진흥왕의 영토 확장 — 순수비 4개의 의미](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/410-silla-jinheung-hwarang-detail.html): 삼국시대 · 경주
 - [411. 선덕여왕 — 신라 최초의 여왕](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/411-silla-queen-seondeok.html): 삼국시대 · 경주
 - [412. 김유신의 전략 — 삼국통일의 군사 설계자](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/412-silla-kim-yusin-strategy.html): 삼국시대 · 경주

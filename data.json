@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-02",
   "stats": {
     "total": 644,
-    "published": 416,
-    "queued": 228,
-    "new": 9
+    "published": 417,
+    "queued": 227,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -76,6 +76,27 @@
       ],
       "related": [],
       "region": [],
+      "num": null,
+      "published": "2026-12-02",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "법흥왕의 불교 공인 — 이차돈의 순교",
+      "description": "527년 이차돈의 순교로 공인된 신라 불교. 법흥왕의 개혁 정치와 율령 반포.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-beopheung-buddhism.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-beopheung-buddhism.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "불교",
+        "정치"
+      ],
+      "related": [],
+      "region": [
+        "경주"
+      ],
       "num": null,
       "published": "2026-12-02",
       "is_new": true,
@@ -8791,27 +8812,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "법흥왕의 불교 공인 — 이차돈의 순교",
-      "description": "527년 이차돈의 순교로 공인된 신라 불교. 법흥왕의 개혁 정치와 율령 반포.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/409-silla-beopheung-buddhism.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/409-silla-beopheung-buddhism.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "불교",
-        "정치"
-      ],
-      "related": [],
-      "region": [
-        "경주"
-      ],
-      "num": 409,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "진흥왕의 영토 확장 — 순수비 4개의 의미",
       "description": "540~576년 진흥왕의 한강 유역·함경도 진출. 북한산·창녕·황초령·마운령 순수비.",
