@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-03",
   "stats": {
     "total": 644,
-    "published": 417,
-    "queued": 227,
-    "new": 9
+    "published": 418,
+    "queued": 226,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -76,6 +76,27 @@
       ],
       "related": [],
       "region": [],
+      "num": null,
+      "published": "2026-12-03",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "진흥왕의 영토 확장 — 순수비 4개의 의미",
+      "description": "540~576년 진흥왕의 한강 유역·함경도 진출. 북한산·창녕·황초령·마운령 순수비.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-jinheung-hwarang-detail.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-jinheung-hwarang-detail.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "전쟁",
+        "정치"
+      ],
+      "related": [],
+      "region": [
+        "경주"
+      ],
       "num": null,
       "published": "2026-12-03",
       "is_new": true,
@@ -8812,27 +8833,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "진흥왕의 영토 확장 — 순수비 4개의 의미",
-      "description": "540~576년 진흥왕의 한강 유역·함경도 진출. 북한산·창녕·황초령·마운령 순수비.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/410-silla-jinheung-hwarang-detail.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/410-silla-jinheung-hwarang-detail.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "전쟁",
-        "정치"
-      ],
-      "related": [],
-      "region": [
-        "경주"
-      ],
-      "num": 410,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "선덕여왕 — 신라 최초의 여왕",
       "description": "632~647년 재위한 신라 최초의 여왕 선덕여왕. 첨성대 건립, 황룡사 9층 목탑, 당나라 외교.",
