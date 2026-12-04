@@ -5,11 +5,11 @@
   "author": "Andy PAK",
   "license": "CC BY 4.0",
   "language": "ko",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-04",
   "stats": {
     "total": 644,
-    "published": 418,
-    "queued": 226,
+    "published": 419,
+    "queued": 225,
     "new": 10
   },
   "endpoints": {
@@ -58,7 +58,7 @@
       ],
       "region": [],
       "num": null,
-      "published": "2026-12-03",
+      "published": "2026-12-04",
       "is_new": true,
       "status": "published"
     },
@@ -77,7 +77,30 @@
       "related": [],
       "region": [],
       "num": null,
-      "published": "2026-12-03",
+      "published": "2026-12-04",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "선덕여왕 — 신라 최초의 여왕",
+      "description": "632~647년 재위한 신라 최초의 여왕 선덕여왕. 첨성대 건립, 황룡사 9층 목탑, 당나라 외교.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-queen-seondeok.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-queen-seondeok.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "정치",
+        "인물"
+      ],
+      "related": [
+        "중국"
+      ],
+      "region": [
+        "경주"
+      ],
+      "num": null,
+      "published": "2026-12-04",
       "is_new": true,
       "status": "published"
     },
@@ -250,7 +273,7 @@
       ],
       "num": null,
       "published": "2026-11-26",
-      "is_new": true,
+      "is_new": false,
       "status": "published"
     },
     {
@@ -8833,29 +8856,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "선덕여왕 — 신라 최초의 여왕",
-      "description": "632~647년 재위한 신라 최초의 여왕 선덕여왕. 첨성대 건립, 황룡사 9층 목탑, 당나라 외교.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/411-silla-queen-seondeok.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/411-silla-queen-seondeok.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "정치",
-        "인물"
-      ],
-      "related": [
-        "중국"
-      ],
-      "region": [
-        "경주"
-      ],
-      "num": 411,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "김유신의 전략 — 삼국통일의 군사 설계자",
       "description": "가야 출신 김유신이 신라 통일 전쟁의 핵심 전략가로 성장한 과정. 황산벌부터 평양까지.",
