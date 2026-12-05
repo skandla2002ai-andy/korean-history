@@ -29,6 +29,9 @@
 
 ## 발행 완료 (420편 · 최신순 · 갱신 2026-12-05)
 
+- [중국 조선족 — 만주 이민의 후손들](https://skandla2002ai-andy.github.io/korean-history/articles/chaoxianzu-china.md): 일제강점기 · 현대 [NEW]
+- [재일교포의 역사 — 차별과 정체성의 100년](https://skandla2002ai-andy.github.io/korean-history/articles/zainichi-koreans.md): 일제강점기 · 현대 [NEW]
+- [한국 이민사 — 하와이 사탕수수밭에서 LA까지](https://skandla2002ai-andy.github.io/korean-history/articles/korean-diaspora-hawaii.md): 현대 [NEW]
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
 - [김유신의 전략 — 삼국통일의 군사 설계자](https://skandla2002ai-andy.github.io/korean-history/articles/silla-kim-yusin-strategy.md): 삼국시대 · 경주 [NEW]
@@ -676,6 +679,107 @@
 - [634. 일본군 위안부 역사](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/634-comfort-women-history.html): 근현대
 - [635. 원폭 피해 조선인](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/635-atomic-bomb-koreans.html): 근현대
 - [636. 분단 협상 과정](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/636-partition-negotiation.html): 근현대
+
+- [637. 고구려 고분벽화 — 세계유산이 된 무덤 그림](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/637-goguryeo-tomb-murals.html): 
+- [638. 삼국사기 편찬 — 김부식이 기록한 삼국의 역사](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/638-samguk-sagi-compiled.html): 
+- [639. 나당전쟁 — 신라가 당나라를 몰아낸 전쟁](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/639-silla-namdang-war-unification.html): 
+- [640. 통일신라 9주 5소경 — 삼국통일 후 행정 체계](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/640-unified-silla-nine-provinces.html): 
+- [641. 발해 상경용천부 — 해동성국의 도성](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/641-balhae-shanggyeong-capital.html): 
+- [642. 궁예와 태봉국 — 후삼국의 패권 다툼](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/642-gung-ye-taebong.html): 
+- [643. 견훤과 후백제 — 경주 급습과 후삼국의 종막](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/643-gyeon-hwon-later-baekje.html): 
+- [644. 고려 현종과 거란 2·3차 침입 — 강동 6주를 지키다](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/644-goryeo-hyeonjong-khitan-wars.html): 
+- [645. 공양왕과 고려 멸망 — 왕조 500년의 최후](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/645-goryeo-gonyang-fall.html): 
+- [646. 갑신정변 — 3일 천하의 개화파 혁명](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/646-joseon-gabshin-coup.html): 
+- [647. 고조선 왕검성 — 단군 조선의 수도](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/647-gojoseon-wanggeom-capital.html): 
+- [648. 부여 — 만주 평원의 초기 국가](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/648-buyeo-kingdom-history.html): 
+- [649. 고려 최씨 무신정권 — 60년의 군사 독재](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/649-goryeo-choi-clan-regime.html): 
+- [650. 조선 사화 — 훈구와 사림의 피의 충돌](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/650-joseon-dohakja-persecution.html): 
+- [651. 임진왜란 해전 — 한산도와 명량](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/651-joseon-imjin-naval-victory.html): 
+- [652. 하멜 표류기 — 조선을 서방에 알린 네덜란드인](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/652-joseon-hamel-castaway.html): 
+- [653. 춘향전 — 판소리와 소설의 고전](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/653-joseon-chunghyangga-pansori.html): 
+- [654. 흥선대원군의 개혁 — 쇄국과 왕권 강화](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/654-joseon-daewongun-reform.html): 
+- [655. 규장각 — 조선 왕실 도서관의 역사](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/655-joseon-gyujanggak-history.html): 
+- [656. 정약용과 실학 — 목민심서의 세계](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/656-joseon-dasan-silhak.html): 
+- [657. 백제 악기와 궁중 음악 — 삼국의 음악 문화](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/657-baekje-court-music.html): 
+- [658. 신라 화랑도 — 세속오계와 청년 엘리트 집단](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/658-silla-hwarang-oath.html): 
+- [659. 수원 화성 — 정조의 개혁 도시](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/659-joseon-suwon-hwaseong.html): 
+- [660. 행주대첩 — 권율의 2,300 대 30,000](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/660-joseon-haengju-battle.html): 
+- [661. 고려청자 — 비색(翡色)의 비밀](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/661-goryeo-celadon-history.html): 
+- [662. 몽골 침입과 고려의 항전](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/662-goryeo-mongol-invasion.html): 
+- [663. 퇴계 이황 — 조선 성리학의 완성](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/663-joseon-dohak-toegye.html): 
+- [664. 고려 광종의 개혁 — 노비안검법과 과거제](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/664-goryeo-gwangong-reform.html): 
+- [665. 박지원과 열하일기 — 북학의 씨앗](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/665-joseon-sirhak-park-jiwon.html): 
+- [666. 고려 건국 — 왕건이 천하를 통일하다](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/666-goryeo-wang-geon-founding.html): 
+- [667. 홍대용과 의산문답 — 지구 자전설의 선구자](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/667-joseon-hongdaeyong-sirhak.html): 
+- [668. 박제가와 북학의 — 소비를 장려한 실학자](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/668-joseon-silhak-bakjega.html): 
+- [669. 일연과 삼국유사 — 신화와 역사의 경계](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/669-goryeo-ilyon-samguk-yusa.html): 
+- [670. 고려의 국제 교역 — 벽란도와 고려(KOREA)의 어원](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/670-goryeo-goryeo-trade.html): 
+- [671. 고려 과거제와 음서 — 두 가지 출세 길](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/671-goryeo-gwa-system.html): 
+- [672. 단군의 홍익인간 — 건국 이념의 기원](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/672-joseon-hongik-ingan.html): 
+- [673. 향가 — 신라와 고려의 노래](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/673-goryeo-hyangga-silla.html): 
+- [674. 병자호란과 삼전도의 굴욕](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/674-joseon-byeongja-invasion.html): 
+- [675. 조선과 동아시아 교역 — 사행과 왜관](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/675-joseon-east-india-trade.html): 
+- [676. 고려의 개경 — 왕도의 도시 계획](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/676-goryeo-noryeong-pass.html): 
+- [677. 조선 궁문학 — 한글 소설의 탄생](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/677-joseon-gungmunhak.html): 
+- [678. 평안도 차별과 홍경래의 난](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/678-joseon-pyeongan-province.html): 
+- [679. 추사 김정희 — 추사체와 세한도](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/679-joseon-chusa-calligraphy.html): 
+- [680. 동학농민운동 — 1894년 갑오년의 혁명](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/680-joseon-donghaek-movement.html): 
+- [681. 갑오개혁 — 조선의 근대화 시도](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/681-joseon-gabo-reform.html): 
+- [682. 독립협회 — 만민공동회와 민권 운동](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/682-joseon-independence-club.html): 
+- [683. 을사늑약 — 대한제국 외교권 강탈](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/683-joseon-eulsa-treaty.html): 
+- [684. 3·1 운동 이후 무장 독립 투쟁](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/684-korean-independence-movement-1919.html): 
+- [685. 대한민국 임시정부 — 상하이에서 충칭까지](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/685-korean-provisional-government.html): 
+- [686. 만해 한용운 — 님의 침묵과 불교 근대화](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/686-joseon-namsun-manhae.html): 
+- [687. 안창호 — 흥사단과 민족 개조론](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/687-korean-independence-an-changho.html): 
+- [688. 이봉창과 윤봉길 — 의열 투쟁의 두 의사](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/688-korean-lee-bongchang.html): 
+- [689. 고려 인삼 외교 — 동아시아 무역의 최고 상품](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/689-goryeo-ginseng-diplomacy.html): 
+- [690. 일본군 위안부 — 역사적 진실과 현재](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/690-korean-history-comfort-women.html): 
+- [691. 1945년 광복 — 해방의 순간](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/691-korean-history-liberation-1945.html): 
+- [692. 제주 4·3 사건 — 섬이 기억하는 비극](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/692-korean-history-jeju-april3.html): 
+- [693. 한국전쟁의 기원 — 누가 먼저 쐈나](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/693-korean-history-korean-war-causes.html): 
+- [694. 인천 상륙 작전 — 맥아더의 도박](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/694-korean-history-inchon-landing.html): 
+- [695. 정전협정 — 멈춘 전쟁, 그 70년](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/695-korean-history-armistice-1953.html): 
+- [696. 5·16 군사 쿠데타 — 박정희의 집권](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/696-korean-history-park-coup-1961.html): 
+- [697. 새마을운동 — 농촌 근대화의 명암](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/697-korean-history-saemaul.html): 
+- [698. 유신 체제 — 10월 유신과 긴급조치](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/698-korean-history-yushin-constitution.html): 
+- [699. 5·18 광주 민주화운동 — 열흘의 항쟁](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/699-korean-history-5-18.html): 
+- [700. 1987년 6월 항쟁 — 직선제 쟁취](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/700-korean-history-1987-democracy.html): 
+- [701. 북방외교 — 노태우의 외교 혁명](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/701-korean-history-nordpolitik.html): 
+- [702. IMF 외환위기 — 1997년 대한민국이 쓰러지다](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/702-korean-history-imf-crisis.html): 
+- [703. 햇볕정책 — 김대중의 대북 포용](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/703-korean-history-sunshine-policy.html): 
+- [704. 한류의 세계화 — K-POP·드라마의 확산](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/704-korean-history-hallyu-spread.html): 
+- [705. 비무장지대(DMZ) — 세계에서 가장 무장된 비무장지대](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/705-korean-history-demilitarized-zone.html): 
+- [706. 한국어의 국제화 — 세종학당과 토픽](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/706-korean-history-hangeul-globalization.html): 
+- [707. 경주 역사 유적 — 신라 천년의 노천 박물관](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/707-joseon-silla-cultural-heritage.html): 
+- [708. 해인사 장경판전 — 800년을 버틴 목조 건축](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/708-joseon-haein-janggyeongpanjeon.html): 
+- [709. 풍수지리 사상과 한국 도시 입지](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/709-goryeo-pungsu-thought.html): 
+- [710. 족보 문화 — 조선의 가족 정체성](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/710-joseon-choson-genealogy.html): 
+- [711. 조선의 향촌 자치 — 향약과 향청](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/711-joseon-saseong-local-gov.html): 
+- [712. 한복의 역사 — 조선 의복 문화](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/712-joseon-hanbok-history.html): 
+- [713. 온돌의 역사 — 한국 난방 문화의 원조](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/713-joseon-ondol-culture.html): 
+- [714. 김치의 역사 — 절임 채소에서 세계 음식까지](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/714-joseon-kimchi-history.html): 
+- [715. 조선의 금속활자 — 세계 최초 인쇄술](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/715-joseon-printing-culture.html): 
+- [716. 원강 불교 — 고려의 국가 불교](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/716-goryeo-wongang-religion.html): 
+- [717. 시조 — 조선의 짧은 노래](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/717-joseon-sijo-literature.html): 
+- [718. 조선 민화 — 서민의 그림](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/718-joseon-mural-painting.html): 
+- [719. 대동법 — 조선 세금 혁명](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/719-joseon-daedong-law.html): 
+- [720. 분청사기 — 청자와 백자 사이](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/720-joseon-goryeo-ceramics-buncheon.html): 
+- [721. 조선 27대 왕 — 519년을 이끈 군주들](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/721-joseon-joseon-kings-overview.html): 
+- [722. 경국대전 — 조선의 헌법](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/722-joseon-national-law-gyeonggukdaejeon.html): 
+- [723. 한양의 도시 계획 — 조선의 수도 서울](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/723-joseon-hanyang-urban.html): 
+- [724. 세종대왕과 훈민정음 — 한글 창제의 비밀](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/724-joseon-sejong-hangul.html): 
+- [725. 천주교 전래와 박해 — 조선의 종교 갈등](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/725-joseon-heungseon-catholicism.html): 
+- [726. 동학의 창시와 교리 — 인내천 사상](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/726-joseon-tonghak-religion.html): 
+- [727. 독립문 — 사대에서 자주로](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/727-joseon-independence-gate.html): 
+- [728. 나라를 지킨 의병들 — 임진왜란과 항일 의병](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/728-joseon-hyeonchung-patriot.html): 
+- [729. 해외 반출 문화재 반환 운동](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/729-korean-history-cultural-heritage-repatriation.html): 
+- [730. 성균관 — 조선의 최고 국립 대학](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/730-goryeo-sungkyunkwan.html): 
+- [731. 조선의 화폐 — 상평통보에서 근대 화폐까지](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/731-joseon-currency-history.html): 
+- [732. 서대문 형무소 — 독립운동가들의 감옥](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/732-joseon-independence-park.html): 
+- [733. 세종 시대의 과학 — 측우기와 혼천의](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/733-joseon-science-sejong.html): 
+- [734. 조선 왕실 의례 — 궁중 문화의 세계](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/734-joseon-palace-culture.html): 
+- [735. 병인양요와 신미양요 — 조선의 개항 전야](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/735-joseon-byeoksa-byeongin.html): 
+- [736. 행정수도 이전 — 세종시의 역사](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/736-korean-history-sejong-city.html): 
 
 ## 라이선스
 
