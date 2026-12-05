@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-05",
   "stats": {
     "total": 644,
-    "published": 419,
-    "queued": 225,
-    "new": 9
+    "published": 420,
+    "queued": 224,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -76,6 +76,27 @@
       ],
       "related": [],
       "region": [],
+      "num": null,
+      "published": "2026-12-05",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "김유신의 전략 — 삼국통일의 군사 설계자",
+      "description": "가야 출신 김유신이 신라 통일 전쟁의 핵심 전략가로 성장한 과정. 황산벌부터 평양까지.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-kim-yusin-strategy.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-kim-yusin-strategy.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "전쟁",
+        "인물"
+      ],
+      "related": [],
+      "region": [
+        "경주"
+      ],
       "num": null,
       "published": "2026-12-05",
       "is_new": true,
@@ -8856,27 +8877,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "김유신의 전략 — 삼국통일의 군사 설계자",
-      "description": "가야 출신 김유신이 신라 통일 전쟁의 핵심 전략가로 성장한 과정. 황산벌부터 평양까지.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/412-silla-kim-yusin-strategy.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/412-silla-kim-yusin-strategy.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "전쟁",
-        "인물"
-      ],
-      "related": [],
-      "region": [
-        "경주"
-      ],
-      "num": 412,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "나당전쟁 — 당나라를 몰아낸 신라",
       "description": "670~676년 신라가 당나라 군대를 한반도에서 몰아낸 전쟁. 매소성·기벌포 전투.",
