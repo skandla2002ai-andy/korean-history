@@ -27,10 +27,11 @@
 
 - https://skandla2002ai-andy.github.io/korean-history/_data/sources.json  (신뢰점수 1~5 · 23개 공식 기관)
 
-## 발행 완료 (420편 · 최신순 · 갱신 2026-12-06)
+## 발행 완료 (421편 · 최신순 · 갱신 2026-12-06)
 
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
+- [나당전쟁 — 당나라를 몰아낸 신라](https://skandla2002ai-andy.github.io/korean-history/articles/silla-tang-war-expulsion.md): 삼국시대 · 경주 [NEW]
 - [김유신의 전략 — 삼국통일의 군사 설계자](https://skandla2002ai-andy.github.io/korean-history/articles/silla-kim-yusin-strategy.md): 삼국시대 · 경주 [NEW]
 - [선덕여왕 — 신라 최초의 여왕](https://skandla2002ai-andy.github.io/korean-history/articles/silla-queen-seondeok.md): 삼국시대 · 경주 [NEW]
 - [진흥왕의 영토 확장 — 순수비 4개의 의미](https://skandla2002ai-andy.github.io/korean-history/articles/silla-jinheung-hwarang-detail.md): 삼국시대 · 경주 [NEW]
@@ -450,9 +451,8 @@
 - [이의민 — 노비의 아들이 최고 권력자가 되다](https://skandla2002ai-andy.github.io/korean-history/articles/uimin.md): 고려
 - [원효의 해골 물](https://skandla2002ai-andy.github.io/korean-history/articles/wonhyo.md): 통일신라
 
-## 발행 예정 큐 (324편)
+## 발행 예정 큐 (323편)
 
-- [413. 나당전쟁 — 당나라를 몰아낸 신라](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/413-silla-tang-war-expulsion.html): 삼국시대 · 경주
 - [414. 골품제의 실상 — 신분이 모든 것을 결정한 사회](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/414-silla-bone-rank-detail.html): 삼국시대 · 경주
 - [415. 신라의 수도 경주 — 인구 100만의 고대 도시](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/415-silla-gyeongju-city.html): 삼국시대 · 경주
 - [416. 신라의 건축과 예술 — 불국사에서 에밀레종까지](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/416-silla-art-architecture.html): 삼국시대 · 경주

@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-06",
   "stats": {
     "total": 744,
-    "published": 420,
-    "queued": 324,
-    "new": 9
+    "published": 421,
+    "queued": 323,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -76,6 +76,28 @@
       ],
       "related": [],
       "region": [],
+      "num": null,
+      "published": "2026-12-06",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "나당전쟁 — 당나라를 몰아낸 신라",
+      "description": "670~676년 신라가 당나라 군대를 한반도에서 몰아낸 전쟁. 매소성·기벌포 전투.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-tang-war-expulsion.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-tang-war-expulsion.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "전쟁"
+      ],
+      "related": [
+        "중국"
+      ],
+      "region": [
+        "경주"
+      ],
       "num": null,
       "published": "2026-12-06",
       "is_new": true,
@@ -8877,28 +8899,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "나당전쟁 — 당나라를 몰아낸 신라",
-      "description": "670~676년 신라가 당나라 군대를 한반도에서 몰아낸 전쟁. 매소성·기벌포 전투.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/413-silla-tang-war-expulsion.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/413-silla-tang-war-expulsion.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "전쟁"
-      ],
-      "related": [
-        "중국"
-      ],
-      "region": [
-        "경주"
-      ],
-      "num": 413,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "골품제의 실상 — 신분이 모든 것을 결정한 사회",
       "description": "신라 골품제의 상세. 성골·진골·6두품·5~1두품의 차별과 최치원의 한탄.",
