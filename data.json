@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-07",
   "stats": {
     "total": 744,
-    "published": 421,
-    "queued": 323,
-    "new": 9
+    "published": 422,
+    "queued": 322,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -76,6 +76,27 @@
       ],
       "related": [],
       "region": [],
+      "num": null,
+      "published": "2026-12-07",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "골품제의 실상 — 신분이 모든 것을 결정한 사회",
+      "description": "신라 골품제의 상세. 성골·진골·6두품·5~1두품의 차별과 최치원의 한탄.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-bone-rank-detail.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-bone-rank-detail.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "사회",
+        "제도"
+      ],
+      "related": [],
+      "region": [
+        "경주"
+      ],
       "num": null,
       "published": "2026-12-07",
       "is_new": true,
@@ -8899,27 +8920,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "골품제의 실상 — 신분이 모든 것을 결정한 사회",
-      "description": "신라 골품제의 상세. 성골·진골·6두품·5~1두품의 차별과 최치원의 한탄.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/414-silla-bone-rank-detail.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/414-silla-bone-rank-detail.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "사회",
-        "제도"
-      ],
-      "related": [],
-      "region": [
-        "경주"
-      ],
-      "num": 414,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "신라의 수도 경주 — 인구 100만의 고대 도시",
       "description": "『삼국유사』가 전하는 경주 178만 호. 동아시아 최대 도시 중 하나였던 신라 왕경의 실체.",
