@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-08",
   "stats": {
     "total": 744,
-    "published": 422,
-    "queued": 322,
-    "new": 9
+    "published": 423,
+    "queued": 321,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -76,6 +76,27 @@
       ],
       "related": [],
       "region": [],
+      "num": null,
+      "published": "2026-12-08",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "신라의 수도 경주 — 인구 100만의 고대 도시",
+      "description": "『삼국유사』가 전하는 경주 178만 호. 동아시아 최대 도시 중 하나였던 신라 왕경의 실체.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-gyeongju-city.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-gyeongju-city.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "역사",
+        "문화"
+      ],
+      "related": [],
+      "region": [
+        "경주"
+      ],
       "num": null,
       "published": "2026-12-08",
       "is_new": true,
@@ -8920,27 +8941,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "신라의 수도 경주 — 인구 100만의 고대 도시",
-      "description": "『삼국유사』가 전하는 경주 178만 호. 동아시아 최대 도시 중 하나였던 신라 왕경의 실체.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/415-silla-gyeongju-city.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/415-silla-gyeongju-city.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "역사",
-        "문화"
-      ],
-      "related": [],
-      "region": [
-        "경주"
-      ],
-      "num": 415,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "신라의 건축과 예술 — 불국사에서 에밀레종까지",
       "description": "통일 이후 신라 불교 건축의 완성. 불국사·석굴암·성덕대왕신종(에밀레종)의 예술성.",
