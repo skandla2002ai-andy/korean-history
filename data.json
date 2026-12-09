@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-09",
   "stats": {
     "total": 744,
-    "published": 423,
-    "queued": 321,
-    "new": 9
+    "published": 424,
+    "queued": 320,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -76,6 +76,27 @@
       ],
       "related": [],
       "region": [],
+      "num": null,
+      "published": "2026-12-09",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "신라의 건축과 예술 — 불국사에서 에밀레종까지",
+      "description": "통일 이후 신라 불교 건축의 완성. 불국사·석굴암·성덕대왕신종(에밀레종)의 예술성.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-art-architecture.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/silla-art-architecture.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "문화",
+        "불교"
+      ],
+      "related": [],
+      "region": [
+        "경주"
+      ],
       "num": null,
       "published": "2026-12-09",
       "is_new": true,
@@ -8941,27 +8962,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "신라의 건축과 예술 — 불국사에서 에밀레종까지",
-      "description": "통일 이후 신라 불교 건축의 완성. 불국사·석굴암·성덕대왕신종(에밀레종)의 예술성.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/416-silla-art-architecture.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/416-silla-art-architecture.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "문화",
-        "불교"
-      ],
-      "related": [],
-      "region": [
-        "경주"
-      ],
-      "num": 416,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "발해 건국 — 대조영의 동모산 기치",
       "description": "698년 고구려 유장 대조영이 동모산에 세운 발해. 고구려 계승 의식과 건국 과정.",
