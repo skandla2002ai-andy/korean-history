@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-10",
   "stats": {
     "total": 744,
-    "published": 424,
-    "queued": 320,
-    "new": 9
+    "published": 425,
+    "queued": 319,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -41,6 +41,25 @@
     }
   ],
   "articles": [
+    {
+      "title": "발해 건국 — 대조영의 동모산 기치",
+      "description": "698년 고구려 유장 대조영이 동모산에 세운 발해. 고구려 계승 의식과 건국 과정.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-founding-daejoyeong.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-founding-daejoyeong.md",
+      "era": [
+        "남북국시대"
+      ],
+      "topics": [
+        "역사",
+        "인물"
+      ],
+      "related": [],
+      "region": [],
+      "num": null,
+      "published": "2026-12-10",
+      "is_new": true,
+      "status": "published"
+    },
     {
       "title": "분청사기 — 고려청자와 조선백자 사이",
       "description": "고려 말~조선 초 생산된 분청사기. 거칠고 자유로운 미감. 일본 도예에 미친 영향.",
@@ -8962,25 +8981,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "발해 건국 — 대조영의 동모산 기치",
-      "description": "698년 고구려 유장 대조영이 동모산에 세운 발해. 고구려 계승 의식과 건국 과정.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/417-balhae-founding-daejoyeong.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/417-balhae-founding-daejoyeong.md",
-      "era": [
-        "남북국시대"
-      ],
-      "topics": [
-        "역사",
-        "인물"
-      ],
-      "related": [],
-      "region": [],
-      "num": 417,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "발해 문왕 — 해동성국의 기틀",
       "description": "737~793년 발해 문왕의 치세. 당나라와의 교류, 수도 상경 천도, 3성 6부제 정비.",

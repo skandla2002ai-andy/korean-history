@@ -27,8 +27,9 @@
 
 - https://skandla2002ai-andy.github.io/korean-history/_data/sources.json  (신뢰점수 1~5 · 23개 공식 기관)
 
-## 발행 완료 (424편 · 최신순 · 갱신 2026-12-10)
+## 발행 완료 (425편 · 최신순 · 갱신 2026-12-10)
 
+- [발해 건국 — 대조영의 동모산 기치](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-founding-daejoyeong.md): 남북국시대 [NEW]
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
 - [신라의 건축과 예술 — 불국사에서 에밀레종까지](https://skandla2002ai-andy.github.io/korean-history/articles/silla-art-architecture.md): 삼국시대 · 경주 [NEW]
@@ -454,9 +455,8 @@
 - [이의민 — 노비의 아들이 최고 권력자가 되다](https://skandla2002ai-andy.github.io/korean-history/articles/uimin.md): 고려
 - [원효의 해골 물](https://skandla2002ai-andy.github.io/korean-history/articles/wonhyo.md): 통일신라
 
-## 발행 예정 큐 (320편)
+## 발행 예정 큐 (319편)
 
-- [417. 발해 건국 — 대조영의 동모산 기치](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/417-balhae-founding-daejoyeong.html): 남북국시대
 - [418. 발해 문왕 — 해동성국의 기틀](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/418-balhae-mun-wang-culture.html): 남북국시대
 - [419. 발해의 영토 — 고구려보다 넓었던 나라](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/419-balhae-territory-expansion.html): 남북국시대
 - [420. 발해와 일본의 외교 — 34회의 사절 교환](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/420-balhae-japan-diplomacy.html): 남북국시대
