@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-11",
   "stats": {
     "total": 744,
-    "published": 425,
-    "queued": 319,
-    "new": 9
+    "published": 426,
+    "queued": 318,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -41,6 +41,27 @@
     }
   ],
   "articles": [
+    {
+      "title": "발해 문왕 — 해동성국의 기틀",
+      "description": "737~793년 발해 문왕의 치세. 당나라와의 교류, 수도 상경 천도, 3성 6부제 정비.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-mun-wang-culture.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-mun-wang-culture.md",
+      "era": [
+        "남북국시대"
+      ],
+      "topics": [
+        "정치",
+        "문화"
+      ],
+      "related": [
+        "중국"
+      ],
+      "region": [],
+      "num": null,
+      "published": "2026-12-11",
+      "is_new": true,
+      "status": "published"
+    },
     {
       "title": "분청사기 — 고려청자와 조선백자 사이",
       "description": "고려 말~조선 초 생산된 분청사기. 거칠고 자유로운 미감. 일본 도예에 미친 영향.",
@@ -8981,27 +9002,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "발해 문왕 — 해동성국의 기틀",
-      "description": "737~793년 발해 문왕의 치세. 당나라와의 교류, 수도 상경 천도, 3성 6부제 정비.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/418-balhae-mun-wang-culture.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/418-balhae-mun-wang-culture.md",
-      "era": [
-        "남북국시대"
-      ],
-      "topics": [
-        "정치",
-        "문화"
-      ],
-      "related": [
-        "중국"
-      ],
-      "region": [],
-      "num": 418,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "발해의 영토 — 고구려보다 넓었던 나라",
       "description": "최전성기 발해의 영토. 연해주·만주·한반도 북부를 아우른 동아시아 강국의 실체.",
