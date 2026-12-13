@@ -27,8 +27,9 @@
 
 - https://skandla2002ai-andy.github.io/korean-history/_data/sources.json  (신뢰점수 1~5 · 23개 공식 기관)
 
-## 발행 완료 (427편 · 최신순 · 갱신 2026-12-13)
+## 발행 완료 (428편 · 최신순 · 갱신 2026-12-13)
 
+- [발해와 일본의 외교 — 34회의 사절 교환](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-japan-diplomacy.md): 남북국시대 [NEW]
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
 - [발해의 영토 — 고구려보다 넓었던 나라](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-territory-expansion.md): 남북국시대 [NEW]
@@ -457,9 +458,8 @@
 - [이의민 — 노비의 아들이 최고 권력자가 되다](https://skandla2002ai-andy.github.io/korean-history/articles/uimin.md): 고려
 - [원효의 해골 물](https://skandla2002ai-andy.github.io/korean-history/articles/wonhyo.md): 통일신라
 
-## 발행 예정 큐 (317편)
+## 발행 예정 큐 (316편)
 
-- [420. 발해와 일본의 외교 — 34회의 사절 교환](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/420-balhae-japan-diplomacy.html): 남북국시대
 - [421. 발해와 신라의 관계 — 남북국의 긴장과 교류](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/421-balhae-silla-relation.html): 남북국시대
 - [422. 발해 문화와 고구려 계승 — 온돌과 이중구조](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/422-balhae-culture-goguryeo.html): 남북국시대
 - [423. 발해의 교역로 — 5도의 길](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/423-balhae-trade-routes.html): 남북국시대

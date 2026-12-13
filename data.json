@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-13",
   "stats": {
     "total": 744,
-    "published": 427,
-    "queued": 317,
-    "new": 9
+    "published": 428,
+    "queued": 316,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -41,6 +41,26 @@
     }
   ],
   "articles": [
+    {
+      "title": "발해와 일본의 외교 — 34회의 사절 교환",
+      "description": "727~919년 발해와 일본의 외교 관계. 34회 사절 파견과 경제·문화 교류.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-japan-diplomacy.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-japan-diplomacy.md",
+      "era": [
+        "남북국시대"
+      ],
+      "topics": [
+        "외교"
+      ],
+      "related": [
+        "일본"
+      ],
+      "region": [],
+      "num": null,
+      "published": "2026-12-13",
+      "is_new": true,
+      "status": "published"
+    },
     {
       "title": "분청사기 — 고려청자와 조선백자 사이",
       "description": "고려 말~조선 초 생산된 분청사기. 거칠고 자유로운 미감. 일본 도예에 미친 영향.",
@@ -9020,26 +9040,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "발해와 일본의 외교 — 34회의 사절 교환",
-      "description": "727~919년 발해와 일본의 외교 관계. 34회 사절 파견과 경제·문화 교류.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/420-balhae-japan-diplomacy.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/420-balhae-japan-diplomacy.md",
-      "era": [
-        "남북국시대"
-      ],
-      "topics": [
-        "외교"
-      ],
-      "related": [
-        "일본"
-      ],
-      "region": [],
-      "num": 420,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "발해와 신라의 관계 — 남북국의 긴장과 교류",
       "description": "남북국시대 발해와 신라의 관계. 적대적 공존에서 신라도(新羅道) 개설까지.",
