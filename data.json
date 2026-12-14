@@ -5,12 +5,12 @@
   "author": "Andy PAK",
   "license": "CC BY 4.0",
   "language": "ko",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "stats": {
     "total": 744,
     "published": 428,
     "queued": 316,
-    "new": 10
+    "new": 9
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -42,26 +42,6 @@
   ],
   "articles": [
     {
-      "title": "발해와 일본의 외교 — 34회의 사절 교환",
-      "description": "727~919년 발해와 일본의 외교 관계. 34회 사절 파견과 경제·문화 교류.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-japan-diplomacy.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-japan-diplomacy.md",
-      "era": [
-        "남북국시대"
-      ],
-      "topics": [
-        "외교"
-      ],
-      "related": [
-        "일본"
-      ],
-      "region": [],
-      "num": null,
-      "published": "2026-12-13",
-      "is_new": true,
-      "status": "published"
-    },
-    {
       "title": "분청사기 — 고려청자와 조선백자 사이",
       "description": "고려 말~조선 초 생산된 분청사기. 거칠고 자유로운 미감. 일본 도예에 미친 영향.",
       "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.html",
@@ -78,7 +58,7 @@
       ],
       "region": [],
       "num": null,
-      "published": "2026-12-13",
+      "published": "2026-12-14",
       "is_new": true,
       "status": "published"
     },
@@ -95,6 +75,26 @@
         "사회"
       ],
       "related": [],
+      "region": [],
+      "num": null,
+      "published": "2026-12-14",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "발해와 일본의 외교 — 34회의 사절 교환",
+      "description": "727~919년 발해와 일본의 외교 관계. 34회 사절 파견과 경제·문화 교류.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-japan-diplomacy.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-japan-diplomacy.md",
+      "era": [
+        "남북국시대"
+      ],
+      "topics": [
+        "외교"
+      ],
+      "related": [
+        "일본"
+      ],
       "region": [],
       "num": null,
       "published": "2026-12-13",
@@ -241,7 +241,7 @@
       ],
       "num": null,
       "published": "2026-12-06",
-      "is_new": true,
+      "is_new": false,
       "status": "published"
     },
     {
