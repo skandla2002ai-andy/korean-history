@@ -27,8 +27,9 @@
 
 - https://skandla2002ai-andy.github.io/korean-history/_data/sources.json  (신뢰점수 1~5 · 23개 공식 기관)
 
-## 발행 완료 (429편 · 최신순 · 갱신 2026-12-15)
+## 발행 완료 (430편 · 최신순 · 갱신 2026-12-15)
 
+- [발해 문화와 고구려 계승 — 온돌과 이중구조](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-culture-goguryeo.md): 남북국시대 [NEW]
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
 - [발해와 신라의 관계 — 남북국의 긴장과 교류](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-silla-relation.md): 남북국시대 [NEW]
@@ -459,9 +460,8 @@
 - [이의민 — 노비의 아들이 최고 권력자가 되다](https://skandla2002ai-andy.github.io/korean-history/articles/uimin.md): 고려
 - [원효의 해골 물](https://skandla2002ai-andy.github.io/korean-history/articles/wonhyo.md): 통일신라
 
-## 발행 예정 큐 (315편)
+## 발행 예정 큐 (314편)
 
-- [422. 발해 문화와 고구려 계승 — 온돌과 이중구조](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/422-balhae-culture-goguryeo.html): 남북국시대
 - [423. 발해의 교역로 — 5도의 길](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/423-balhae-trade-routes.html): 남북국시대
 - [424. 발해 멸망 — 거란에 의한 15일 붕괴](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/424-balhae-fall-926.html): 남북국시대
 - [425. 발해 유민과 고려 — 두 나라의 통합](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/425-balhae-refugees-goryeo.html): 남북국시대 · 개성
