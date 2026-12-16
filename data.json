@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-16",
   "stats": {
     "total": 744,
-    "published": 430,
-    "queued": 314,
-    "new": 9
+    "published": 431,
+    "queued": 313,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -41,6 +41,25 @@
     }
   ],
   "articles": [
+    {
+      "title": "발해의 교역로 — 5도의 길",
+      "description": "발해의 5대 대외 교역로. 영주도·조공도·신라도·일본도·거란도의 물류 네트워크.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-trade-routes.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-trade-routes.md",
+      "era": [
+        "남북국시대"
+      ],
+      "topics": [
+        "경제",
+        "외교"
+      ],
+      "related": [],
+      "region": [],
+      "num": null,
+      "published": "2026-12-16",
+      "is_new": true,
+      "status": "published"
+    },
     {
       "title": "분청사기 — 고려청자와 조선백자 사이",
       "description": "고려 말~조선 초 생산된 분청사기. 거칠고 자유로운 미감. 일본 도예에 미친 영향.",
@@ -9078,25 +9097,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "발해의 교역로 — 5도의 길",
-      "description": "발해의 5대 대외 교역로. 영주도·조공도·신라도·일본도·거란도의 물류 네트워크.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/423-balhae-trade-routes.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/423-balhae-trade-routes.md",
-      "era": [
-        "남북국시대"
-      ],
-      "topics": [
-        "경제",
-        "외교"
-      ],
-      "related": [],
-      "region": [],
-      "num": 423,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "발해 멸망 — 거란에 의한 15일 붕괴",
       "description": "926년 거란 야율아보기의 침공으로 15일 만에 멸망한 발해. 유민들의 고려 망명.",
