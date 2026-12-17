@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-17",
   "stats": {
     "total": 744,
-    "published": 431,
-    "queued": 313,
-    "new": 9
+    "published": 432,
+    "queued": 312,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -41,6 +41,25 @@
     }
   ],
   "articles": [
+    {
+      "title": "발해 멸망 — 거란에 의한 15일 붕괴",
+      "description": "926년 거란 야율아보기의 침공으로 15일 만에 멸망한 발해. 유민들의 고려 망명.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-fall-926.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-fall-926.md",
+      "era": [
+        "남북국시대"
+      ],
+      "topics": [
+        "전쟁",
+        "역사"
+      ],
+      "related": [],
+      "region": [],
+      "num": null,
+      "published": "2026-12-17",
+      "is_new": true,
+      "status": "published"
+    },
     {
       "title": "분청사기 — 고려청자와 조선백자 사이",
       "description": "고려 말~조선 초 생산된 분청사기. 거칠고 자유로운 미감. 일본 도예에 미친 영향.",
@@ -9097,25 +9116,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "발해 멸망 — 거란에 의한 15일 붕괴",
-      "description": "926년 거란 야율아보기의 침공으로 15일 만에 멸망한 발해. 유민들의 고려 망명.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/424-balhae-fall-926.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/424-balhae-fall-926.md",
-      "era": [
-        "남북국시대"
-      ],
-      "topics": [
-        "전쟁",
-        "역사"
-      ],
-      "related": [],
-      "region": [],
-      "num": 424,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "발해 유민과 고려 — 두 나라의 통합",
       "description": "926년 발해 멸망 후 고려로 망명한 유민들. 태자 대광현의 귀순과 고려의 수용.",
