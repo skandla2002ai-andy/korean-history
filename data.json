@@ -5,11 +5,11 @@
   "author": "Andy PAK",
   "license": "CC BY 4.0",
   "language": "ko",
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "stats": {
     "total": 744,
-    "published": 432,
-    "queued": 312,
+    "published": 433,
+    "queued": 311,
     "new": 10
   },
   "endpoints": {
@@ -42,21 +42,22 @@
   ],
   "articles": [
     {
-      "title": "발해 멸망 — 거란에 의한 15일 붕괴",
-      "description": "926년 거란 야율아보기의 침공으로 15일 만에 멸망한 발해. 유민들의 고려 망명.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-fall-926.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-fall-926.md",
+      "title": "발해 유민과 고려 — 두 나라의 통합",
+      "description": "926년 발해 멸망 후 고려로 망명한 유민들. 태자 대광현의 귀순과 고려의 수용.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-refugees-goryeo.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-refugees-goryeo.md",
       "era": [
         "남북국시대"
       ],
       "topics": [
-        "전쟁",
         "역사"
       ],
       "related": [],
-      "region": [],
+      "region": [
+        "개성"
+      ],
       "num": null,
-      "published": "2026-12-17",
+      "published": "2026-12-18",
       "is_new": true,
       "status": "published"
     },
@@ -77,7 +78,7 @@
       ],
       "region": [],
       "num": null,
-      "published": "2026-12-17",
+      "published": "2026-12-18",
       "is_new": true,
       "status": "published"
     },
@@ -92,6 +93,25 @@
       "topics": [
         "문화",
         "사회"
+      ],
+      "related": [],
+      "region": [],
+      "num": null,
+      "published": "2026-12-18",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "발해 멸망 — 거란에 의한 15일 붕괴",
+      "description": "926년 거란 야율아보기의 침공으로 15일 만에 멸망한 발해. 유민들의 고려 망명.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-fall-926.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-fall-926.md",
+      "era": [
+        "남북국시대"
+      ],
+      "topics": [
+        "전쟁",
+        "역사"
       ],
       "related": [],
       "region": [],
@@ -232,7 +252,7 @@
       "region": [],
       "num": null,
       "published": "2026-12-10",
-      "is_new": true,
+      "is_new": false,
       "status": "published"
     },
     {
@@ -9116,26 +9136,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "발해 유민과 고려 — 두 나라의 통합",
-      "description": "926년 발해 멸망 후 고려로 망명한 유민들. 태자 대광현의 귀순과 고려의 수용.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/425-balhae-refugees-goryeo.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/425-balhae-refugees-goryeo.md",
-      "era": [
-        "남북국시대"
-      ],
-      "topics": [
-        "역사"
-      ],
-      "related": [],
-      "region": [
-        "개성"
-      ],
-      "num": 425,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "통일신라의 문화 전성기 — 8세기 경주의 빛",
       "description": "8세기 통일신라의 문화 절정. 불국사·석굴암 완성, 신라방 설치, 원측·혜초의 활동.",
