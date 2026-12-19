@@ -5,11 +5,11 @@
   "author": "Andy PAK",
   "license": "CC BY 4.0",
   "language": "ko",
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-19",
   "stats": {
     "total": 744,
-    "published": 433,
-    "queued": 311,
+    "published": 434,
+    "queued": 310,
     "new": 10
   },
   "endpoints": {
@@ -42,26 +42,6 @@
   ],
   "articles": [
     {
-      "title": "발해 유민과 고려 — 두 나라의 통합",
-      "description": "926년 발해 멸망 후 고려로 망명한 유민들. 태자 대광현의 귀순과 고려의 수용.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-refugees-goryeo.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-refugees-goryeo.md",
-      "era": [
-        "남북국시대"
-      ],
-      "topics": [
-        "역사"
-      ],
-      "related": [],
-      "region": [
-        "개성"
-      ],
-      "num": null,
-      "published": "2026-12-18",
-      "is_new": true,
-      "status": "published"
-    },
-    {
       "title": "분청사기 — 고려청자와 조선백자 사이",
       "description": "고려 말~조선 초 생산된 분청사기. 거칠고 자유로운 미감. 일본 도예에 미친 영향.",
       "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.html",
@@ -78,7 +58,7 @@
       ],
       "region": [],
       "num": null,
-      "published": "2026-12-18",
+      "published": "2026-12-19",
       "is_new": true,
       "status": "published"
     },
@@ -96,6 +76,47 @@
       ],
       "related": [],
       "region": [],
+      "num": null,
+      "published": "2026-12-19",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "통일신라의 문화 전성기 — 8세기 경주의 빛",
+      "description": "8세기 통일신라의 문화 절정. 불국사·석굴암 완성, 신라방 설치, 원측·혜초의 활동.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/unified-silla-culture-peak.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/unified-silla-culture-peak.md",
+      "era": [
+        "남북국시대"
+      ],
+      "topics": [
+        "문화",
+        "불교"
+      ],
+      "related": [],
+      "region": [
+        "경주"
+      ],
+      "num": null,
+      "published": "2026-12-19",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "발해 유민과 고려 — 두 나라의 통합",
+      "description": "926년 발해 멸망 후 고려로 망명한 유민들. 태자 대광현의 귀순과 고려의 수용.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-refugees-goryeo.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/balhae-refugees-goryeo.md",
+      "era": [
+        "남북국시대"
+      ],
+      "topics": [
+        "역사"
+      ],
+      "related": [],
+      "region": [
+        "개성"
+      ],
       "num": null,
       "published": "2026-12-18",
       "is_new": true,
@@ -233,7 +254,7 @@
       "region": [],
       "num": null,
       "published": "2026-12-11",
-      "is_new": true,
+      "is_new": false,
       "status": "published"
     },
     {
@@ -9136,27 +9157,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "통일신라의 문화 전성기 — 8세기 경주의 빛",
-      "description": "8세기 통일신라의 문화 절정. 불국사·석굴암 완성, 신라방 설치, 원측·혜초의 활동.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/426-unified-silla-culture-peak.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/426-unified-silla-culture-peak.md",
-      "era": [
-        "남북국시대"
-      ],
-      "topics": [
-        "문화",
-        "불교"
-      ],
-      "related": [],
-      "region": [
-        "경주"
-      ],
-      "num": 426,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "삼국의 외교전 — 동맹과 배신의 역사",
       "description": "고구려·백제·신라의 복잡한 동맹 관계. 나제동맹의 성립과 붕괴, 나당동맹의 형성.",
