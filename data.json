@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-19",
   "stats": {
     "total": 744,
-    "published": 434,
-    "queued": 310,
-    "new": 10
+    "published": 435,
+    "queued": 309,
+    "new": 11
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -73,6 +73,25 @@
       "topics": [
         "문화",
         "사회"
+      ],
+      "related": [],
+      "region": [],
+      "num": null,
+      "published": "2026-12-19",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "삼국의 외교전 — 동맹과 배신의 역사",
+      "description": "고구려·백제·신라의 복잡한 동맹 관계. 나제동맹의 성립과 붕괴, 나당동맹의 형성.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-diplomacy.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-diplomacy.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "외교",
+        "역사"
       ],
       "related": [],
       "region": [],
@@ -9157,25 +9176,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "삼국의 외교전 — 동맹과 배신의 역사",
-      "description": "고구려·백제·신라의 복잡한 동맹 관계. 나제동맹의 성립과 붕괴, 나당동맹의 형성.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/427-three-kingdoms-diplomacy.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/427-three-kingdoms-diplomacy.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "외교",
-        "역사"
-      ],
-      "related": [],
-      "region": [],
-      "num": 427,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "삼국시대 농업과 경제 — 철제 농기구의 혁명",
       "description": "삼국시대 철제 농기구 보급과 농업 생산성 증가. 저수지 축조와 수전농업의 확대.",
