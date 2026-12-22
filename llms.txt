@@ -27,7 +27,7 @@
 
 - https://skandla2002ai-andy.github.io/korean-history/_data/sources.json  (신뢰점수 1~5 · 23개 공식 기관)
 
-## 발행 완료 (436편 · 최신순 · 갱신 2026-12-21)
+## 발행 완료 (436편 · 최신순 · 갱신 2026-12-22)
 
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
@@ -38,7 +38,7 @@
 - [발해 멸망 — 거란에 의한 15일 붕괴](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-fall-926.md): 남북국시대 [NEW]
 - [발해의 교역로 — 5도의 길](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-trade-routes.md): 남북국시대 [NEW]
 - [발해 문화와 고구려 계승 — 온돌과 이중구조](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-culture-goguryeo.md): 남북국시대 [NEW]
-- [발해와 신라의 관계 — 남북국의 긴장과 교류](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-silla-relation.md): 남북국시대 [NEW]
+- [발해와 신라의 관계 — 남북국의 긴장과 교류](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-silla-relation.md): 남북국시대
 - [발해와 일본의 외교 — 34회의 사절 교환](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-japan-diplomacy.md): 남북국시대
 - [발해의 영토 — 고구려보다 넓었던 나라](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-territory-expansion.md): 남북국시대
 - [발해 문왕 — 해동성국의 기틀](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-mun-wang-culture.md): 남북국시대
