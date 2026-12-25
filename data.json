@@ -5,11 +5,11 @@
   "author": "Andy PAK",
   "license": "CC BY 4.0",
   "language": "ko",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "stats": {
     "total": 744,
-    "published": 439,
-    "queued": 305,
+    "published": 440,
+    "queued": 304,
     "new": 10
   },
   "endpoints": {
@@ -58,7 +58,7 @@
       ],
       "region": [],
       "num": null,
-      "published": "2026-12-24",
+      "published": "2026-12-25",
       "is_new": true,
       "status": "published"
     },
@@ -77,7 +77,26 @@
       "related": [],
       "region": [],
       "num": null,
-      "published": "2026-12-24",
+      "published": "2026-12-25",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "삼국의 문자 생활 — 한자 수용과 이두 발달",
+      "description": "삼국의 한자 수용 과정. 설총의 이두 체계화와 향가 표기, 구결의 발달.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-writing-culture.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-writing-culture.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "문화",
+        "교육"
+      ],
+      "related": [],
+      "region": [],
+      "num": null,
+      "published": "2026-12-25",
       "is_new": true,
       "status": "published"
     },
@@ -233,7 +252,7 @@
       "region": [],
       "num": null,
       "published": "2026-12-17",
-      "is_new": true,
+      "is_new": false,
       "status": "published"
     },
     {
@@ -9252,25 +9271,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "삼국의 문자 생활 — 한자 수용과 이두 발달",
-      "description": "삼국의 한자 수용 과정. 설총의 이두 체계화와 향가 표기, 구결의 발달.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/432-three-kingdoms-writing-culture.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/432-three-kingdoms-writing-culture.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "문화",
-        "교육"
-      ],
-      "related": [],
-      "region": [],
-      "num": 432,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "삼국의 대외 무역 — 비단길에서 바닷길까지",
       "description": "삼국시대의 대외 교역 실태. 중국·일본과의 교역품 목록과 장보고 이전의 해상 무역.",
