@@ -27,10 +27,11 @@
 
 - https://skandla2002ai-andy.github.io/korean-history/_data/sources.json  (신뢰점수 1~5 · 23개 공식 기관)
 
-## 발행 완료 (440편 · 최신순 · 갱신 2026-12-25)
+## 발행 완료 (441편 · 최신순 · 갱신 2026-12-26)
 
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
+- [삼국의 대외 무역 — 비단길에서 바닷길까지](https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-trade.md): 삼국시대 [NEW]
 - [삼국의 문자 생활 — 한자 수용과 이두 발달](https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-writing-culture.md): 삼국시대 [NEW]
 - [삼국의 군사 체계 비교 — 각국의 강점과 약점](https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-military.md): 삼국시대 [NEW]
 - [삼국시대 여성 — 전쟁의 시대를 살았던 여성들](https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-women.md): 삼국시대 [NEW]
@@ -38,7 +39,7 @@
 - [삼국시대 농업과 경제 — 철제 농기구의 혁명](https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-agriculture.md): 삼국시대 [NEW]
 - [삼국의 외교전 — 동맹과 배신의 역사](https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-diplomacy.md): 삼국시대 [NEW]
 - [통일신라의 문화 전성기 — 8세기 경주의 빛](https://skandla2002ai-andy.github.io/korean-history/articles/unified-silla-culture-peak.md): 남북국시대 · 경주 [NEW]
-- [발해 유민과 고려 — 두 나라의 통합](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-refugees-goryeo.md): 남북국시대 · 개성 [NEW]
+- [발해 유민과 고려 — 두 나라의 통합](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-refugees-goryeo.md): 남북국시대 · 개성
 - [발해 멸망 — 거란에 의한 15일 붕괴](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-fall-926.md): 남북국시대
 - [발해의 교역로 — 5도의 길](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-trade-routes.md): 남북국시대
 - [발해 문화와 고구려 계승 — 온돌과 이중구조](https://skandla2002ai-andy.github.io/korean-history/articles/balhae-culture-goguryeo.md): 남북국시대
@@ -470,9 +471,8 @@
 - [이의민 — 노비의 아들이 최고 권력자가 되다](https://skandla2002ai-andy.github.io/korean-history/articles/uimin.md): 고려
 - [원효의 해골 물](https://skandla2002ai-andy.github.io/korean-history/articles/wonhyo.md): 통일신라
 
-## 발행 예정 큐 (304편)
+## 발행 예정 큐 (303편)
 
-- [433. 삼국의 대외 무역 — 비단길에서 바닷길까지](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/433-three-kingdoms-trade.html): 삼국시대
 - [434. 삼국의 과학기술 — 무기·건축·의학](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/434-three-kingdoms-science.html): 삼국시대
 - [435. 가야 연맹 — 철의 왕국의 흥망](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/435-gaya-confederation.html): 삼국시대
 - [436. 삼국 문화 비교 — 같은 듯 다른 세 나라](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/436-three-kingdoms-comparison-culture.html): 삼국시대
