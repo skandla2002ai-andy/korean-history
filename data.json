@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-29",
   "stats": {
     "total": 744,
-    "published": 443,
-    "queued": 301,
-    "new": 9
+    "published": 444,
+    "queued": 300,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -73,6 +73,25 @@
       "topics": [
         "문화",
         "사회"
+      ],
+      "related": [],
+      "region": [],
+      "num": null,
+      "published": "2026-12-29",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "삼국 문화 비교 — 같은 듯 다른 세 나라",
+      "description": "고구려·백제·신라 문화의 공통점과 차이점. 고분·불상·음악·복식으로 본 삼국의 개성.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-comparison-culture.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-comparison-culture.md",
+      "era": [
+        "삼국시대"
+      ],
+      "topics": [
+        "문화",
+        "고고학"
       ],
       "related": [],
       "region": [],
@@ -9332,25 +9351,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "삼국 문화 비교 — 같은 듯 다른 세 나라",
-      "description": "고구려·백제·신라 문화의 공통점과 차이점. 고분·불상·음악·복식으로 본 삼국의 개성.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/436-three-kingdoms-comparison-culture.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/436-three-kingdoms-comparison-culture.md",
-      "era": [
-        "삼국시대"
-      ],
-      "topics": [
-        "문화",
-        "고고학"
-      ],
-      "related": [],
-      "region": [],
-      "num": 436,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "왕건의 고려 건국 — 후삼국 통일의 완성",
       "description": "918년 왕건이 세운 고려. 후백제 멸망과 935년 신라 항복으로 완성된 후삼국 통일.",

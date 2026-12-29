@@ -27,10 +27,11 @@
 
 - https://skandla2002ai-andy.github.io/korean-history/_data/sources.json  (신뢰점수 1~5 · 23개 공식 기관)
 
-## 발행 완료 (443편 · 최신순 · 갱신 2026-12-29)
+## 발행 완료 (444편 · 최신순 · 갱신 2026-12-29)
 
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
+- [삼국 문화 비교 — 같은 듯 다른 세 나라](https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-comparison-culture.md): 삼국시대 [NEW]
 - [가야 연맹 — 철의 왕국의 흥망](https://skandla2002ai-andy.github.io/korean-history/articles/gaya-confederation.md): 삼국시대 [NEW]
 - [삼국의 과학기술 — 무기·건축·의학](https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-science.md): 삼국시대 [NEW]
 - [삼국의 대외 무역 — 비단길에서 바닷길까지](https://skandla2002ai-andy.github.io/korean-history/articles/three-kingdoms-trade.md): 삼국시대 [NEW]
@@ -473,9 +474,8 @@
 - [이의민 — 노비의 아들이 최고 권력자가 되다](https://skandla2002ai-andy.github.io/korean-history/articles/uimin.md): 고려
 - [원효의 해골 물](https://skandla2002ai-andy.github.io/korean-history/articles/wonhyo.md): 통일신라
 
-## 발행 예정 큐 (301편)
+## 발행 예정 큐 (300편)
 
-- [436. 삼국 문화 비교 — 같은 듯 다른 세 나라](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/436-three-kingdoms-comparison-culture.html): 삼국시대
 - [437. 왕건의 고려 건국 — 후삼국 통일의 완성](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/437-goryeo-taejo-founding.html): 고려 · 개성
 - [438. 광종의 개혁 — 노비안검법과 과거제](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/438-goryeo-gwangjong-reform.html): 고려 · 개성
 - [439. 성종의 제도 정비 — 고려 통치 체계의 완성](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/439-goryeo-seongjong-system.html): 고려 · 개성
