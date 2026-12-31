@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-31",
   "stats": {
     "total": 744,
-    "published": 445,
-    "queued": 299,
-    "new": 9
+    "published": 446,
+    "queued": 298,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -57,6 +57,27 @@
         "일본"
       ],
       "region": [],
+      "num": null,
+      "published": "2026-12-31",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "광종의 개혁 — 노비안검법과 과거제",
+      "description": "949년 광종의 노비안검법 실시와 958년 과거제 도입. 호족 세력 억제와 왕권 강화.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/goryeo-gwangjong-reform.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/goryeo-gwangjong-reform.md",
+      "era": [
+        "고려"
+      ],
+      "topics": [
+        "정치",
+        "제도"
+      ],
+      "related": [],
+      "region": [
+        "개성"
+      ],
       "num": null,
       "published": "2026-12-31",
       "is_new": true,
@@ -9372,27 +9393,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "광종의 개혁 — 노비안검법과 과거제",
-      "description": "949년 광종의 노비안검법 실시와 958년 과거제 도입. 호족 세력 억제와 왕권 강화.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/438-goryeo-gwangjong-reform.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/438-goryeo-gwangjong-reform.md",
-      "era": [
-        "고려"
-      ],
-      "topics": [
-        "정치",
-        "제도"
-      ],
-      "related": [],
-      "region": [
-        "개성"
-      ],
-      "num": 438,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "성종의 제도 정비 — 고려 통치 체계의 완성",
       "description": "981년 성종의 중앙·지방 통치 체계 정비. 최승로의 시무 28조와 유교 정치 이념 확립.",
