@@ -8,9 +8,9 @@
   "lastUpdated": "2027-01-01",
   "stats": {
     "total": 744,
-    "published": 446,
-    "queued": 298,
-    "new": 9
+    "published": 447,
+    "queued": 297,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -57,6 +57,27 @@
         "일본"
       ],
       "region": [],
+      "num": null,
+      "published": "2027-01-01",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "성종의 제도 정비 — 고려 통치 체계의 완성",
+      "description": "981년 성종의 중앙·지방 통치 체계 정비. 최승로의 시무 28조와 유교 정치 이념 확립.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/goryeo-seongjong-system.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/goryeo-seongjong-system.md",
+      "era": [
+        "고려"
+      ],
+      "topics": [
+        "정치",
+        "제도"
+      ],
+      "related": [],
+      "region": [
+        "개성"
+      ],
       "num": null,
       "published": "2027-01-01",
       "is_new": true,
@@ -9393,27 +9414,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "성종의 제도 정비 — 고려 통치 체계의 완성",
-      "description": "981년 성종의 중앙·지방 통치 체계 정비. 최승로의 시무 28조와 유교 정치 이념 확립.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/439-goryeo-seongjong-system.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/439-goryeo-seongjong-system.md",
-      "era": [
-        "고려"
-      ],
-      "topics": [
-        "정치",
-        "제도"
-      ],
-      "related": [],
-      "region": [
-        "개성"
-      ],
-      "num": 439,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "현종과 거란 전쟁 — 나라의 운명을 건 30년",
       "description": "993·1010·1018년 거란의 3차 침입. 강조의 정변, 현종의 피난, 강감찬의 귀주대첩.",

@@ -27,9 +27,10 @@
 
 - https://skandla2002ai-andy.github.io/korean-history/_data/sources.json  (신뢰점수 1~5 · 23개 공식 기관)
 
-## 발행 완료 (446편 · 최신순 · 갱신 2027-01-01)
+## 발행 완료 (447편 · 최신순 · 갱신 2027-01-01)
 
 - [분청사기 — 고려청자와 조선백자 사이](https://skandla2002ai-andy.github.io/korean-history/articles/buncheong-ware.md): 조선 [NEW]
+- [성종의 제도 정비 — 고려 통치 체계의 완성](https://skandla2002ai-andy.github.io/korean-history/articles/goryeo-seongjong-system.md): 고려 · 개성 [NEW]
 - [민화 — 민중의 꿈과 소망을 그린 그림](https://skandla2002ai-andy.github.io/korean-history/articles/korean-minhwa.md): 조선 [NEW]
 - [광종의 개혁 — 노비안검법과 과거제](https://skandla2002ai-andy.github.io/korean-history/articles/goryeo-gwangjong-reform.md): 고려 · 개성 [NEW]
 - [왕건의 고려 건국 — 후삼국 통일의 완성](https://skandla2002ai-andy.github.io/korean-history/articles/goryeo-taejo-founding.md): 고려 · 개성 [NEW]
@@ -476,9 +477,8 @@
 - [이의민 — 노비의 아들이 최고 권력자가 되다](https://skandla2002ai-andy.github.io/korean-history/articles/uimin.md): 고려
 - [원효의 해골 물](https://skandla2002ai-andy.github.io/korean-history/articles/wonhyo.md): 통일신라
 
-## 발행 예정 큐 (298편)
+## 발행 예정 큐 (297편)
 
-- [439. 성종의 제도 정비 — 고려 통치 체계의 완성](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/439-goryeo-seongjong-system.html): 고려 · 개성
 - [440. 현종과 거란 전쟁 — 나라의 운명을 건 30년](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/440-goryeo-hyeonjong-war.html): 고려 · 개성
 - [441. 문종 시대 — 고려의 황금기](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/441-goryeo-munjong-culture.html): 고려 · 개성
 - [442. 이자겸의 난 — 외척 권력의 극단](https://skandla2002ai-andy.github.io/korean-history/_queue/articles/442-goryeo-injong-ijaegyeom.html): 고려 · 개성
