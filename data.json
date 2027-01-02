@@ -8,9 +8,9 @@
   "lastUpdated": "2027-01-02",
   "stats": {
     "total": 744,
-    "published": 447,
-    "queued": 297,
-    "new": 9
+    "published": 448,
+    "queued": 296,
+    "new": 10
   },
   "endpoints": {
     "llms_txt": "https://skandla2002ai-andy.github.io/korean-history/llms.txt",
@@ -57,6 +57,26 @@
         "일본"
       ],
       "region": [],
+      "num": null,
+      "published": "2027-01-02",
+      "is_new": true,
+      "status": "published"
+    },
+    {
+      "title": "현종과 거란 전쟁 — 나라의 운명을 건 30년",
+      "description": "993·1010·1018년 거란의 3차 침입. 강조의 정변, 현종의 피난, 강감찬의 귀주대첩.",
+      "html_url": "https://skandla2002ai-andy.github.io/korean-history/articles/goryeo-hyeonjong-war.html",
+      "md_url": "https://skandla2002ai-andy.github.io/korean-history/articles/goryeo-hyeonjong-war.md",
+      "era": [
+        "고려"
+      ],
+      "topics": [
+        "전쟁"
+      ],
+      "related": [],
+      "region": [
+        "개성"
+      ],
       "num": null,
       "published": "2027-01-02",
       "is_new": true,
@@ -9414,26 +9434,6 @@
     }
   ],
   "queue": [
-    {
-      "title": "현종과 거란 전쟁 — 나라의 운명을 건 30년",
-      "description": "993·1010·1018년 거란의 3차 침입. 강조의 정변, 현종의 피난, 강감찬의 귀주대첩.",
-      "html_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/440-goryeo-hyeonjong-war.html",
-      "md_url": "https://skandla2002ai-andy.github.io/korean-history/_queue/articles/440-goryeo-hyeonjong-war.md",
-      "era": [
-        "고려"
-      ],
-      "topics": [
-        "전쟁"
-      ],
-      "related": [],
-      "region": [
-        "개성"
-      ],
-      "num": 440,
-      "published": null,
-      "is_new": false,
-      "status": "queue"
-    },
     {
       "title": "문종 시대 — 고려의 황금기",
       "description": "1046~1083년 문종의 치세. 경제 번영, 대각국사 의천 출가, 고려 문화의 전성기.",
